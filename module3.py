@@ -1,3 +1,73 @@
+# The for loop and the else branch
+for i in range(5):
+    print(i)
+else:
+    print("else:", i)
+
+i = 111
+for i in range(2, 1):
+    print(i)
+else:
+    print("else:", i)
+
+
+#  The while loop and the else branch
+i = 1
+while i < 5:
+    print(i)
+    i += 1
+else:
+    print("else:", i)
+
+print(" ")
+
+i = 5
+while i < 5:
+    print(i)
+    i += 1
+else:
+    print("else:", i)
+
+# Prompt the user to enter a word it should eat the vowels
+user_word = str(input("Please enter a word:"))
+# and assign it to the user_word variable.
+user_word = user_word.upper()
+
+for letter in user_word:
+    
+    if letter == "A":
+        continue
+    elif letter == "E":
+        continue
+    elif letter == "I":
+        continue
+    elif letter == "O":
+        continue
+    elif letter == "U":
+        continue
+    else:
+        print(letter)
+
+    # Complete the body of the for loop.
+
+
+
+# break - excercise
+counter = 0
+word = "chupacabra"
+
+while True:
+    secret_word = str(input("Please enter a secret exit word:"))
+    
+    if word == secret_word:
+        print("You've successfully left the loop.")
+        break
+    else:
+        counter += 1
+
+print(" ")
+print(" ")
+
 # break - example
 
 print("The break instruction:")
@@ -6,7 +76,8 @@ for i in range(1, 6):
         break
     print("Inside the loop.", i)
 print("Outside the loop.")
-
+print(" ")
+print(" ")
 
 # continue - example
 
@@ -17,7 +88,8 @@ for i in range(1, 6):
     print("Inside the loop.", i)
 print("Outside the loop.")
 
-
+print(" ")
+print(" ")
 
 #imported time module and used sleep method
 import time
